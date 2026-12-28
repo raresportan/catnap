@@ -1,0 +1,55 @@
+<style>
+#game-loading {
+  --load-background: radial-gradient(ellipse at 50% 42%, #783c31, #3e2124 72%);
+  --load-text: #fff1cb;
+}
+#game-loading .load-art {
+  width: 58px;
+  height: 58px;
+  border: 2px solid #ffbc80;
+  border-radius: 50%;
+  background: repeating-linear-gradient(45deg, #a44336 0 3px, #f1a05d 3px 6px, #f9b679 6px 7px);
+  box-shadow: inset 0 0 12px #542d27bd, 0 10px 24px #29121582;
+  animation: catnap-yarn 1.6s ease-in-out infinite;
+}
+@keyframes catnap-yarn {
+  0%, 100% { transform: translateX(-16px) rotate(-32deg); }
+  50% { transform: translateX(16px) rotate(32deg); }
+}
+#game-loading {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 24px;
+  padding: 24px;
+  background: var(--load-background);
+  color: var(--load-text);
+  text-align: center;
+  font: 1.15rem/1.35 Georgia, serif;
+  letter-spacing: .035em;
+}
+#game-loading p { margin: 0; }
+#game-loading button {
+  padding: .5em 1.1em;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+#game-loading.load-failed .load-art { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  #game-loading .load-art,
+  #game-loading .load-art i { animation: none; }
+}
+</style>
+<div id="game-loading" data-surface="canvas" data-images="floor.png">
+  <div class="load-art" aria-hidden="true"></div>
+  <p role="status">Loading Catnap…</p>
+  <button type="button" hidden>Retry</button>
+</div>
+<script defer src="loading.js"></script>
