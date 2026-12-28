@@ -1,5 +1,7 @@
 # Catnap
 
+A cosy puzzle game: turn and fit sleeping cats into a box until every space is filled, over 24 boxes.
+
 [Play in browser](https://raresportan.github.io/catnap/)
 
 ![Catnap gameplay screenshot](preview.png)
