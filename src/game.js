@@ -5,10 +5,10 @@ const coats=[
  ['#ffedcd','#ac6137','#fff9ec'],['#c08561','#74443c','#ffe1b9'],
  ['#aabbcf','#67758f','#fff4dc'],['#ffce87','#dd7741','#fff7db']]
 let pillows=[]
-let data=window.saved||{level:0,done:[],mute:false},cats,n,toys,u,X,Y,historyStack,drag,hint,menu=false,win=false,buttons=[],t=0,mx=0,my=0,scale,dx,dy,ac,wonAt,notice='',expires=0
+let data=gameStorage.load()||{level:0,done:[],mute:false},cats,n,toys,u,X,Y,historyStack,drag,hint,menu=false,win=false,buttons=[],t=0,mx=0,my=0,scale,dx,dy,ac,wonAt,notice='',expires=0
 function save(){
  data.state=snapshot()
- window.webkit?.messageHandlers.save.postMessage(JSON.stringify(data))
+ gameStorage.save(data)
 }
 function sound(freq,dur=.24,delay=0,volume=.07){
  if(data.mute||!ac)return

@@ -1,5 +1,7 @@
 # Catnap
 
+[Play in browser](https://raresportan.github.io/catnap/)
+
 ![Catnap gameplay screenshot](preview.png)
 
 Open Catnap.app on macOS. Fit every cat into the box. Yarn stays where it is. From box 13 onward, every pillow needs a cat's head.
