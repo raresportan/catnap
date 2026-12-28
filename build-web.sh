@@ -8,3 +8,4 @@ sed -e '/^<!-- browser-loading-screen -->$/r web/loading.html' \
   -e 's|<script src="game.js"></script>||' src/catnap.html > "$output/index.html"
 cp web/loading.js "$output/"
 cp src/*.js src/*.png "$output/"
+python3 web/build-offline.py "$output"

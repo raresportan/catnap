@@ -4,6 +4,10 @@
 
 ![Catnap gameplay screenshot](preview.png)
 
+## Install for offline play
+
+Open [the browser game](https://raresportan.github.io/catnap/) while online. Use the install option in Chrome or Edge, or **File → Add to Dock** in Safari on Mac. Open the installed game once while online. When **Ready to play offline** appears, the game files are stored on your device and you can launch it without a connection.
+
 Open Catnap.app on macOS. Fit every cat into the box. Yarn stays where it is. From box 13 onward, every pillow needs a cat's head.
 
 Drag a cat into place, or drag it out to return it to the floor. Click to rotate. Space turns a cat around your pointer while you hold it. Green shows a valid drop. Red indicates a collision or a body covering a pillow.
